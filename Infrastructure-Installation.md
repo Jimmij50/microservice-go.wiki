@@ -1,4 +1,6 @@
-# Local K8s Deployment
+# Infrastructure Installation
+
+## Local K8s Deployment
 * Install minikube
 
     [minikube start](https://minikube.sigs.k8s.io/docs/start/)
